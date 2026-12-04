@@ -2,6 +2,18 @@
 
 All notable changes to this project will be documented in this file. See [versionize](https://github.com/versionize/versionize) for commit guidelines.
 
+<a name="6.0.1"></a>
+## [6.0.1](https://www.github.com/JaCraig/Data.Modeler/releases/tag/v6.0.1) (2026-12-04)
+
+### Bug Fixes
+
+* Bump the dependencies group with 1 update ([1e4de25](https://www.github.com/JaCraig/Data.Modeler/commit/1e4de2571e4365a33b4c5473b005ca8c8b57a9a4))
+
+### Other
+
+* Merge pull request #440 from JaCraig/dependabot/nuget/dot-config/dependencies-e4a59442af ([dabcc10](https://www.github.com/JaCraig/Data.Modeler/commit/dabcc1033161c4253c3457cabce9de49d7b835f7))
+* Change Dependabot workflow trigger to pull_request ([536462f](https://www.github.com/JaCraig/Data.Modeler/commit/536462f8df34d9d2f9ad20daac637892c2717338))
+
 <a name="6.0.0"></a>
 ## [6.0.0](https://www.github.com/JaCraig/Data.Modeler/releases/tag/v6.0.0) (2026-11-12)
 
